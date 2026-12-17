@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhagyashri Pawar | Agri-Business Analytics Portfolio</title>
+<meta name="description" content="Six Power BI and web dashboards on agri exports and supply chain: profitability, wastage, market research and cold chain.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f4f2;--card:#fff;--ink:#12261d;--mut:#5d6f66;--line:#d9e1dc;--green:#1d6b4a;--mango:#e08a00}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a15;--card:#15251d;--ink:#e8f1ec;--mut:#98ada3;--line:#27402f;--green:#4fc08d;--mango:#f2a93b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 Manrope,system-ui,Arial,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:36px 20px 28px}
+h1{margin:0;font-size:34px;font-weight:800;letter-spacing:-.6px;line-height:1.15}
+.role{color:var(--green);font-weight:700;margin-top:6px}
+.intro{color:var(--mut);max-width:640px;margin:10px 0 0}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+a.pill{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);padding:7px 13px;border-radius:99px;font-weight:500;font-size:13px}
+a.pill:hover{border-color:var(--green)}
+h2{font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mut);margin:34px 0 12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;border-top:4px solid var(--green)}
+.card.soon{border-top-color:var(--line);opacity:.8}
+.n{font-size:12px;font-weight:700;color:var(--mut)}
+.card h3{margin:4px 0 6px;font-size:18px;line-height:1.25}
+.card p{margin:0 0 12px;color:var(--mut);font-size:14px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tags span{font-size:11px;font-weight:700;color:var(--green);background:color-mix(in srgb,var(--green) 12%,transparent);padding:2px 8px;border-radius:99px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{text-decoration:none;font-weight:700;font-size:13px;padding:8px 13px;border-radius:8px}
+.btn.live{background:var(--green);color:#fff}
+.btn.live:hover{filter:brightness(1.1)}
+.btn.code{color:var(--ink);border:1px solid var(--line)}
+.btn.code:hover{border-color:var(--green)}
+.badge{font-size:12px;font-weight:700;color:var(--mango)}
+
+/* animation */
+.js .rise{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rise.in{opacity:1;transform:none}
+.card{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s}
+.js .card.in{transition:transform .25s ease,box-shadow .25s,border-color .25s;transition-delay:0s}
+.js .card.in:hover{transform:translateY(-5px);box-shadow:0 14px 30px -14px color-mix(in srgb,var(--green) 55%,transparent);border-color:var(--green)}
+.bar{height:3px;width:0;background:linear-gradient(90deg,var(--green),var(--mango));border-radius:3px;margin-top:12px;animation:grow 1.2s .3s ease forwards}
+@keyframes grow{to{width:140px}}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.stats b{display:block;font-size:30px;font-weight:800;color:var(--green);line-height:1}
+.stats span{font-size:12px;color:var(--mut)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:6px;animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.js .rise{opacity:1;transform:none;transition:none}.bar{animation:none;width:140px}.dot{animation:none}.card,.card:hover{transition:none;transform:none!important}}
+a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+footer{margin-top:36px;color:var(--mut);font-size:12px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}h1{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="rise">Bhagyashri Satish Pawar</h1><div class="bar"></div>
+  <div class="role rise" style="--d:.1s">Agri-Business Analytics &middot; Power BI, DAX, Power Query</div>
+  <p class="intro rise" style="--d:.2s">Six dashboards that connect agri exports and supply chain decisions: what earns profit, where fruit is lost, which markets to enter and how the cold chain performs.</p>
+  <div class="stats rise" style="--d:.3s"><div><b id="s1">0</b><span>dashboards</span></div><div><b id="s2">0</b><span>live now</span></div><div><b id="s3">0</b><span>domains</span></div></div>
+  <div class="links rise" style="--d:.4s" id="contact"></div>
+
+  <h2 class="rise">Export analytics</h2>
+  <div class="grid" id="g1"></div>
+  <h2 class="rise">Supply chain analytics</h2>
+  <div class="grid" id="g2"></div>
+
+  <footer>All datasets are synthetic practice data unless a project says otherwise. Web dashboards were built with AI assistance (Claude); data cleaning and measures were done in Power BI.</footer>
+</div>
+
+<script>
+/* EDIT HERE. Add a live URL when a project is ready; leave live:"" to show "Coming soon". */
+const USER='bhagyashri-pawar0029', LINKEDIN='';
+const P=[
+ {g:1,t:'Horticulture Export Analytics',d:'Shipment reliability, cold-chain wastage and financial loss across 420 exports.',tags:['Power BI','DAX','Delays'],
+  live:'https://'+USER+'.github.io/export-dashboard/',repo:'export-dashboard'},
+ {g:1,t:'Export Sales & Profitability',d:'Revenue, net profit and margin by country and product, with live CSV tracking.',tags:['Power Query','DAX','Profit'],
+  live:'https://'+USER+'.github.io/export-sales-dashboard/',repo:'export-sales-dashboard'},
+ {g:1,t:'Export Market Research',d:'Which countries to target: import demand, growth, tariffs and India\u2019s market share.',tags:['Market research','CAGR'],
+  live:'',repo:'export-market-research-dashboard'},
+ {g:2,t:'Wastage & Inventory Tracker',d:'Daily stock, wastage by warehouse and reason, and reorder alerts.',tags:['Inventory','Wastage %'],
+  live:'',repo:'wastage-inventory-tracker'},
+ {g:2,t:'Cold Chain Control Tower',d:'Container risk, temperature breaches and delays on one control screen.',tags:['Cold chain','Risk'],
+  live:'',repo:'cold-chain-control-tower'},
+ {g:2,t:'Freight & Carrier Performance',d:'Which carriers and lanes cost the most and arrive late.',tags:['Logistics','Freight cost'],
+  live:'',repo:'freight-carrier-performance'}
+];
+P.forEach((p,i)=>{
+  const ready=!!p.live;
+  const el=document.createElement('article');el.className='card rise'+(ready?'':' soon');el.style.setProperty('--d',((i%3)*0.12)+'s');
+  el.innerHTML=`<div class="n">Project ${i+1}${ready?' &middot; <span class="dot"></span>Live':''}</div><h3>${p.t}</h3><p>${p.d}</p>
+  <div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div>
+  <div class="btns">${ready
+    ?`<a class="btn live" href="${p.live}" target="_blank" rel="noopener">Open dashboard</a><a class="btn code" href="https://github.com/${USER}/${p.repo}" target="_blank" rel="noopener">Code &amp; README</a>`
+    :`<span class="badge">Coming soon</span>`}</div>`;
+  document.getElementById('g'+p.g).appendChild(el);
+});
+const c=document.getElementById('contact');
+c.innerHTML=`<a class="pill" href="https://github.com/${USER}" target="_blank" rel="noopener">GitHub</a>`+
+  (LINKEDIN?`<a class="pill" href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>`:'');
+
+/* motion: scroll reveal + count-up */
+document.documentElement.classList.add('js');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rise').forEach(el=>still?el.classList.add('in'):io.observe(el));
+function count(id,to){const el=document.getElementById(id);if(still||!to){el.textContent=to;return}
+  const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1100);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}
+count('s1',P.length);count('s2',P.filter(p=>p.live).length);count('s3',new Set(P.map(p=>p.g)).size);
+</script>
+</body>
+</html>
