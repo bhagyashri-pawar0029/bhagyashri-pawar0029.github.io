@@ -16,9 +16,7 @@ Six dashboards that connect agri exports and supply chain decisions.
 
 | Project | What it shows |
 |---|---|
-| [Wastage & Inventory Tracker](https://bhagyashri-pawar0029.github.io/wastage-inventory-tracker/) | Stock, wastage and reorder alerts |
-| Cold Chain Control Tower (coming soon) | Container risk and temperature breaches |
-| Freight & Carrier Performance (coming soon) | Carrier delays and freight cost |
+| 
 | [Wastage & Inventory Tracker](https://bhagyashri-pawar0029.github.io/wastage-inventory-tracker/) | Stock, wastage and reorder alerts |
 | Cold Chain Control Tower (coming soon) | Container risk and temperature breaches |
 | Freight & Carrier Performance (coming soon) | Carrier delays and freight cost |
