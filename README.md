@@ -21,10 +21,10 @@ Six dashboards that connect agri exports and supply chain decisions.
 | Freight & Carrier Performance (coming soon) | Carrier delays and freight cost |
 
 ## Tools
-Power BI, Power Query, DAX, HTML, CSS, JavaScript, GitHub Pages.
+Power BI, Power Query, DAX, GitHub Pages.
 
 ## Note
 Datasets are synthetic practice data. The web pages were built with AI assistance (Claude); the data cleaning and DAX measures were done in Power BI.
 
-**Author:** Bhagyashri Satish Pawar, B.Voc. Agri Business Management
+**Author:** Bhagyashri Satish Pawar, B.Voc. Agri Business Management Student.
 GitHub: [bhagyashri-pawar0029](https://github.com/bhagyashri-pawar0029)
